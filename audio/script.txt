@@ -1,0 +1,13 @@
+Hi, I'm Rah-hool Ag-ar-wahl. Seven years of experience in tech, five of them building product in payments — at Shaadi-dot-com, Juspay Technologies, and Pay-secure Technology.
+
+My product journey started at Shaadi-dot-com, where I led user research with one hundred and fifty plus customers and shipped features that drove a fifteen percent jump in daily active users and lifted engagement by five percent.
+
+At Juss-pay, I moved into payments — managing three-point-four million dollars in transaction volume across Southeast Asia and the Middle East, shipping features across U-P-I, cards, wallets, and bank transfers, holding ninety-nine-point-nine percent uptime, and authoring twenty plus root-cause analyses on live payment failures.
+
+Today at Pay-secure, I own payment orchestration across three hundred plus global integrations. I automated our gateway integration pipeline with A-I models — cutting turnaround from two weeks to two days across Worldpay, Checkout-dot-com, and Stripe. I shipped Visa and Mastercard network tokenization end-to-end, lifting authorization rates four-point-two percent and cutting card-not-present fraud thirty-one percent. And I own the P-R-Ds for recurring payments, Google Pay, Apple Pay, and crypto rails.
+
+Outside work, I build with A-I — a Claude Vision calorie estimator, this video resume in code, and a nine-week A-I portfolio with case studies.
+
+I-I-T for the engineering foundation, I-I-M for the product thinking, seven years in fintech for the discipline.
+
+If you're hiring a P-M for a payments or A-I-forward team — let's talk. Portfolio link and LinkedIn are below. Thanks for watching.

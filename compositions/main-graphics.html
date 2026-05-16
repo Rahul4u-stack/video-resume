@@ -1,0 +1,358 @@
+<template id="main-graphics-template">
+  <div
+    data-composition-id="main-graphics"
+    data-width="1920"
+    data-height="1080"
+    data-duration="94"
+    style="position:absolute;inset:0;background:#0a0f1f;overflow:hidden;"
+  >
+    <!-- ============================================================
+         BACKGROUND — clean professional dark canvas
+         ============================================================ -->
+    <div id="bg-accent" style="position:absolute;top:50%;right:-300px;transform:translateY(-50%);width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,0.06) 0%,transparent 65%);z-index:1;pointer-events:none;"></div>
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent 0%,rgba(59,130,246,0.4) 50%,transparent 100%);z-index:50;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent 0%,rgba(59,130,246,0.25) 50%,transparent 100%);z-index:50;"></div>
+
+    <!-- ============================================================
+         SCENE 1: HOOK (0 - 10.6s)
+         ============================================================ -->
+    <div id="scene-1" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <div style="position:absolute;top:50%;left:80px;transform:translateY(-50%);">
+        <div class="s1-name" style="font-size:11rem;font-weight:900;line-height:0.95;letter-spacing:-0.04em;color:#ffffff;opacity:0;">Rahul<br/>Agarwal</div>
+        <div class="s1-role" style="margin-top:40px;font-size:2.5rem;font-weight:600;color:#94a3b8;letter-spacing:-0.02em;opacity:0;">Product Manager · AI Builder</div>
+      </div>
+      <div style="position:absolute;top:50%;right:80px;transform:translateY(-50%);text-align:right;">
+        <div class="s1-meta-label" style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.3em;margin-bottom:20px;opacity:0;">EXPERIENCE</div>
+        <div class="s1-years" style="font-size:14rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#3b82f6;opacity:0;">7</div>
+        <div class="s1-years-label" style="font-size:1.75rem;font-weight:500;color:#94a3b8;letter-spacing:0.05em;margin-top:10px;opacity:0;">years in tech</div>
+        <div class="s1-companies" style="margin-top:40px;font-family:'JetBrains Mono',monospace;font-size:20px;color:#cbd5e1;letter-spacing:0.1em;opacity:0;line-height:1.8;">SHAADI.COM<br/>JUSPAY<br/>PAYSECURE</div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCENE 2: SHAADI.COM (10.6 - 23.2s) — 3 stats now
+         ============================================================ -->
+    <div id="scene-2" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <div style="position:absolute;top:120px;left:80px;">
+        <div class="s2-period" style="font-family:'JetBrains Mono',monospace;font-size:22px;color:#3b82f6;letter-spacing:0.25em;opacity:0;">2021 – 2022</div>
+        <div class="s2-company" style="margin-top:20px;font-size:7rem;font-weight:900;letter-spacing:-0.03em;color:#ffffff;opacity:0;">Shaadi.com</div>
+        <div class="s2-role" style="margin-top:10px;font-size:2rem;font-weight:500;color:#94a3b8;opacity:0;">Associate Product Manager</div>
+      </div>
+
+      <!-- Three-stat row -->
+      <div style="position:absolute;bottom:180px;left:80px;right:80px;display:flex;justify-content:space-between;gap:40px;">
+        <div class="s2-stat s2-stat1" style="flex:1;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">User research</div>
+          <div style="margin-top:14px;font-size:9rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#ffffff;">150<span style="color:#3b82f6;font-size:5rem;">+</span></div>
+          <div style="margin-top:8px;font-size:1.3rem;font-weight:500;color:#94a3b8;">customer interviews</div>
+        </div>
+        <div class="s2-stat s2-stat2" style="flex:1;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">DAU lift</div>
+          <div style="margin-top:14px;font-size:9rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#10b981;">+15<span style="font-size:5rem;">%</span></div>
+          <div style="margin-top:8px;font-size:1.3rem;font-weight:500;color:#94a3b8;">daily active users</div>
+        </div>
+        <div class="s2-stat s2-stat3" style="flex:1;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">Engagement</div>
+          <div style="margin-top:14px;font-size:9rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#10b981;">+5<span style="font-size:5rem;">%</span></div>
+          <div style="margin-top:8px;font-size:1.3rem;font-weight:500;color:#94a3b8;">platform engagement lift</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCENE 3: JUSPAY (23.2 - 42.3s) — 3 stats + payment chips
+         ============================================================ -->
+    <div id="scene-3" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <div style="position:absolute;top:120px;left:80px;">
+        <div class="s3-period" style="font-family:'JetBrains Mono',monospace;font-size:22px;color:#3b82f6;letter-spacing:0.25em;opacity:0;">2022 – 2025</div>
+        <div class="s3-company" style="margin-top:20px;font-size:7rem;font-weight:900;letter-spacing:-0.03em;color:#ffffff;opacity:0;">Juspay Technologies</div>
+        <div class="s3-role" style="margin-top:10px;font-size:2rem;font-weight:500;color:#94a3b8;opacity:0;">Technical Product Manager · SEA &amp; MENA</div>
+      </div>
+
+      <!-- Payment method chips (top-right) -->
+      <div style="position:absolute;top:140px;right:80px;display:flex;flex-direction:column;align-items:flex-end;gap:12px;">
+        <div class="s3-methods-label" style="font-family:'JetBrains Mono',monospace;font-size:16px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;margin-bottom:8px;opacity:0;">Payment methods</div>
+        <div class="s3-method-chips" style="display:flex;gap:10px;opacity:0;flex-wrap:wrap;justify-content:flex-end;max-width:600px;">
+          <span style="padding:8px 18px;background:#1e293b;border:1.5px solid #3b82f6;border-radius:6px;font-size:1.1rem;font-weight:600;color:#ffffff;">UPI</span>
+          <span style="padding:8px 18px;background:#1e293b;border:1.5px solid #3b82f6;border-radius:6px;font-size:1.1rem;font-weight:600;color:#ffffff;">Cards</span>
+          <span style="padding:8px 18px;background:#1e293b;border:1.5px solid #3b82f6;border-radius:6px;font-size:1.1rem;font-weight:600;color:#ffffff;">Wallets</span>
+          <span style="padding:8px 18px;background:#1e293b;border:1.5px solid #3b82f6;border-radius:6px;font-size:1.1rem;font-weight:600;color:#ffffff;">Bank Transfers</span>
+        </div>
+      </div>
+
+      <!-- Three-stat row -->
+      <div style="position:absolute;bottom:180px;left:80px;right:80px;display:flex;justify-content:space-between;gap:60px;">
+        <div class="s3-stat s3-stat1" style="flex:1;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">Volume managed</div>
+          <div style="margin-top:14px;font-size:8.5rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#ffffff;">$3.4<span style="color:#3b82f6;font-size:5rem;">M</span></div>
+          <div style="margin-top:8px;font-size:1.4rem;font-weight:500;color:#94a3b8;">SEA + MENA payments</div>
+        </div>
+        <div class="s3-stat s3-stat2" style="flex:1;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">Uptime maintained</div>
+          <div style="margin-top:14px;font-size:8.5rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#10b981;">99.9<span style="font-size:5rem;">%</span></div>
+          <div style="margin-top:8px;font-size:1.4rem;font-weight:500;color:#94a3b8;">across 3 years</div>
+        </div>
+        <div class="s3-stat s3-stat3" style="flex:1;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:18px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">RCAs authored</div>
+          <div style="margin-top:14px;font-size:8.5rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#ffffff;">20<span style="color:#3b82f6;font-size:5rem;">+</span></div>
+          <div style="margin-top:8px;font-size:1.4rem;font-weight:500;color:#94a3b8;">on live payment failures</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCENE 4: PAYSECURE (42.3 - 70.8s) — multi-beat: scope → LLM → tokenization → PRDs
+         ============================================================ -->
+    <div id="scene-4" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <!-- Persistent header (visible throughout scene 4) -->
+      <div style="position:absolute;top:120px;left:80px;">
+        <div class="s4-period" style="font-family:'JetBrains Mono',monospace;font-size:22px;color:#3b82f6;letter-spacing:0.25em;opacity:0;">2025 – PRESENT</div>
+        <div class="s4-company" style="margin-top:20px;font-size:6rem;font-weight:900;letter-spacing:-0.03em;color:#ffffff;opacity:0;">Paysecure Technology</div>
+        <div class="s4-role" style="margin-top:10px;font-size:1.75rem;font-weight:500;color:#94a3b8;opacity:0;">Product Manager · Payment Orchestration</div>
+      </div>
+
+      <!-- Beat 1: 300+ integrations (42.3 - 47.5s) -->
+      <div class="s4-beat s4-beat1" style="position:absolute;bottom:160px;left:80px;right:80px;opacity:0;">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:20px;color:#475569;letter-spacing:0.25em;text-transform:uppercase;">Integrations led</div>
+        <div style="margin-top:14px;font-size:13rem;font-weight:900;line-height:0.9;letter-spacing:-0.05em;color:#ffffff;">300<span style="color:#3b82f6;">+</span></div>
+        <div style="margin-top:10px;font-size:1.8rem;font-weight:500;color:#94a3b8;">global PSPs, acquirers, networks · card · crypto · APMs</div>
+      </div>
+
+      <!-- Beat 2: LLM automation (47.5 - 56s) -->
+      <div class="s4-beat s4-beat2" style="position:absolute;bottom:160px;left:80px;right:80px;opacity:0;">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:20px;color:#3b82f6;letter-spacing:0.25em;text-transform:uppercase;">LLM-AUTOMATED INTEGRATION PIPELINE</div>
+        <div style="margin-top:14px;display:flex;align-items:baseline;gap:30px;">
+          <div style="font-size:5.5rem;font-weight:900;color:#64748b;text-decoration:line-through;text-decoration-color:#475569;letter-spacing:-0.03em;">2 weeks</div>
+          <div style="font-size:3rem;color:#10b981;font-weight:700;">→</div>
+          <div style="font-size:9rem;font-weight:900;color:#10b981;letter-spacing:-0.05em;">2 days</div>
+        </div>
+        <div class="s4-beat2-chips" style="margin-top:30px;display:flex;gap:14px;">
+          <span style="padding:10px 22px;background:#1e293b;border:2px solid #3b82f6;border-radius:8px;font-size:1.4rem;font-weight:600;color:#ffffff;">Worldpay</span>
+          <span style="padding:10px 22px;background:#1e293b;border:2px solid #3b82f6;border-radius:8px;font-size:1.4rem;font-weight:600;color:#ffffff;">Checkout.com</span>
+          <span style="padding:10px 22px;background:#1e293b;border:2px solid #3b82f6;border-radius:8px;font-size:1.4rem;font-weight:600;color:#ffffff;">Stripe</span>
+        </div>
+      </div>
+
+      <!-- Beat 3: Visa+MC Tokenization (56 - 66s) -->
+      <div class="s4-beat s4-beat3" style="position:absolute;bottom:160px;left:80px;right:80px;opacity:0;">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:20px;color:#3b82f6;letter-spacing:0.25em;text-transform:uppercase;">VISA &amp; MASTERCARD NETWORK TOKENIZATION</div>
+        <div style="margin-top:20px;display:flex;gap:60px;align-items:flex-start;">
+          <div style="flex:1;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:16px;color:#475569;letter-spacing:0.2em;text-transform:uppercase;">Auth rate lift</div>
+            <div style="margin-top:10px;font-size:9rem;font-weight:900;line-height:0.9;color:#10b981;letter-spacing:-0.05em;">+4.2<span style="font-size:5rem;">%</span></div>
+          </div>
+          <div style="width:2px;background:#3b82f6;align-self:stretch;opacity:0.4;"></div>
+          <div style="flex:1;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:16px;color:#475569;letter-spacing:0.2em;text-transform:uppercase;">CNP fraud cut</div>
+            <div style="margin-top:10px;font-size:9rem;font-weight:900;line-height:0.9;color:#10b981;letter-spacing:-0.05em;">-31<span style="font-size:5rem;">%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat 4: PRDs (66 - 70.8s) -->
+      <div class="s4-beat s4-beat4" style="position:absolute;bottom:160px;left:80px;right:80px;opacity:0;">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:20px;color:#3b82f6;letter-spacing:0.25em;text-transform:uppercase;">PRD OWNERSHIP</div>
+        <div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:18px;">
+          <span class="s4-prd-chip" style="padding:18px 32px;background:#1e293b;border:2px solid #3b82f6;border-radius:10px;font-size:1.8rem;font-weight:700;color:#ffffff;opacity:0;">Recurring Payments</span>
+          <span class="s4-prd-chip" style="padding:18px 32px;background:#1e293b;border:2px solid #3b82f6;border-radius:10px;font-size:1.8rem;font-weight:700;color:#ffffff;opacity:0;">Google Pay</span>
+          <span class="s4-prd-chip" style="padding:18px 32px;background:#1e293b;border:2px solid #3b82f6;border-radius:10px;font-size:1.8rem;font-weight:700;color:#ffffff;opacity:0;">Apple Pay</span>
+          <span class="s4-prd-chip" style="padding:18px 32px;background:#1e293b;border:2px solid #3b82f6;border-radius:10px;font-size:1.8rem;font-weight:700;color:#ffffff;opacity:0;">Crypto Rails</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCENE 5: AI BRIDGE (70.8 - 79.3s) — short, 3 items
+         ============================================================ -->
+    <div id="scene-5" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <div style="position:absolute;top:50%;left:80px;right:80px;transform:translateY(-50%);">
+        <div class="s5-eyebrow" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#3b82f6;letter-spacing:0.3em;text-transform:uppercase;opacity:0;">Outside work</div>
+        <div class="s5-headline" style="margin-top:20px;font-size:6rem;font-weight:900;letter-spacing:-0.03em;color:#ffffff;opacity:0;">I build with <span style="color:#3b82f6;">AI</span>.</div>
+
+        <div style="margin-top:60px;display:flex;flex-direction:column;gap:24px;">
+          <div class="s5-item s5-item1" style="display:flex;align-items:center;gap:30px;opacity:0;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:1.8rem;color:#3b82f6;font-weight:700;">→</div>
+            <div style="font-size:2.6rem;font-weight:700;color:#ffffff;">Claude Vision Calorie Estimator</div>
+            <div style="font-size:1.4rem;color:#94a3b8;">React + Flask · live in production</div>
+          </div>
+          <div class="s5-item s5-item2" style="display:flex;align-items:center;gap:30px;opacity:0;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:1.8rem;color:#3b82f6;font-weight:700;">→</div>
+            <div style="font-size:2.6rem;font-weight:700;color:#ffffff;">This video resume — in code</div>
+            <div style="font-size:1.4rem;color:#94a3b8;">Hyperframes + Claude</div>
+          </div>
+          <div class="s5-item s5-item3" style="display:flex;align-items:center;gap:30px;opacity:0;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:1.8rem;color:#3b82f6;font-weight:700;">→</div>
+            <div style="font-size:2.6rem;font-weight:700;color:#ffffff;">9-week AI portfolio</div>
+            <div style="font-size:1.4rem;color:#94a3b8;">case studies per project</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCENE 6: CRED LINE (79.3 - 85.5s)
+         ============================================================ -->
+    <div id="scene-6" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <div style="position:absolute;top:50%;left:80px;right:80px;transform:translateY(-50%);display:flex;gap:80px;justify-content:space-between;">
+        <div class="s6-cred s6-cred1" style="flex:1;text-align:center;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#3b82f6;letter-spacing:0.3em;">01</div>
+          <div style="margin-top:30px;font-size:9rem;font-weight:900;letter-spacing:-0.05em;color:#ffffff;line-height:0.9;">IIT</div>
+          <div style="margin-top:20px;font-size:1.8rem;font-weight:500;color:#94a3b8;line-height:1.4;">Roorkee · B.Tech CS<br/><span style="color:#cbd5e1;">engineering foundation</span></div>
+        </div>
+        <div style="width:1px;background:linear-gradient(180deg,transparent,#3b82f6,transparent);align-self:stretch;"></div>
+        <div class="s6-cred s6-cred2" style="flex:1;text-align:center;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#3b82f6;letter-spacing:0.3em;">02</div>
+          <div style="margin-top:30px;font-size:9rem;font-weight:900;letter-spacing:-0.05em;color:#ffffff;line-height:0.9;">IIM</div>
+          <div style="margin-top:20px;font-size:1.8rem;font-weight:500;color:#94a3b8;line-height:1.4;">Kozhikode · MBA<br/><span style="color:#cbd5e1;">product thinking</span></div>
+        </div>
+        <div style="width:1px;background:linear-gradient(180deg,transparent,#3b82f6,transparent);align-self:stretch;"></div>
+        <div class="s6-cred s6-cred3" style="flex:1;text-align:center;opacity:0;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#3b82f6;letter-spacing:0.3em;">03</div>
+          <div style="margin-top:30px;font-size:9rem;font-weight:900;letter-spacing:-0.05em;color:#ffffff;line-height:0.9;">7 yrs</div>
+          <div style="margin-top:20px;font-size:1.8rem;font-weight:500;color:#94a3b8;line-height:1.4;">fintech &amp; payments<br/><span style="color:#cbd5e1;">discipline</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         SCENE 7: CTA (85.5 - 94s)
+         ============================================================ -->
+    <div id="scene-7" style="position:absolute;inset:0;z-index:20;opacity:0;">
+      <div style="position:absolute;top:50%;left:80px;right:80px;transform:translateY(-50%);">
+        <div class="s7-question" style="font-size:5rem;font-weight:800;letter-spacing:-0.03em;color:#ffffff;line-height:1.05;opacity:0;">Hiring a PM for a payments<br/>or <span style="color:#3b82f6;">AI-forward team?</span></div>
+
+        <div style="margin-top:80px;display:flex;gap:60px;align-items:center;">
+          <div class="s7-link s7-link1" style="opacity:0;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:20px;color:#3b82f6;letter-spacing:0.25em;text-transform:uppercase;">Portfolio</div>
+            <div style="margin-top:12px;font-size:2rem;font-weight:700;color:#ffffff;">ai-portfolio-seven-drab.vercel.app</div>
+          </div>
+          <div class="s7-link s7-link2" style="opacity:0;">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:20px;color:#3b82f6;letter-spacing:0.25em;text-transform:uppercase;">LinkedIn</div>
+            <div style="margin-top:12px;font-size:2.4rem;font-weight:700;color:#ffffff;">linkedin.com/in/rahul-agar</div>
+          </div>
+        </div>
+
+        <div class="s7-thanks" style="margin-top:80px;font-family:'JetBrains Mono',monospace;font-size:1.4rem;color:#475569;letter-spacing:0.3em;text-transform:uppercase;opacity:0;">Thanks for watching</div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         TIMELINE
+         ============================================================ -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      function updateIndex() {} // no-op (index strip removed)
+
+      // ===== SCENE 1: HOOK (0 - 10.6s) =====
+      tl.set("#scene-1", { opacity: 1 }, 0);
+      tl.fromTo(".s1-name", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 0.3);
+      tl.to(".s1-role", { opacity: 1, duration: 0.4 }, 1.4);
+      tl.fromTo(".s1-meta-label", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4 }, 2.0);
+      tl.fromTo(".s1-years",      { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.7, ease: "back.out(1.4)" }, 2.2);
+      tl.to(".s1-years-label", { opacity: 1, duration: 0.4 }, 2.9);
+      tl.to(".s1-companies",   { opacity: 1, duration: 0.5 }, 7.4);
+      tl.to("#scene-1", { opacity: 0, duration: 0.4 }, 10.2);
+
+      // ===== SCENE 2: SHAADI.COM (10.6 - 23.2s) =====
+      tl.set("#scene-2", { opacity: 1 }, 10.6);
+      tl.fromTo(".s2-period",  { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 10.7);
+      tl.fromTo(".s2-company", { y: 40,  opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 10.9);
+      tl.to(".s2-role", { opacity: 1, duration: 0.4 }, 11.4);
+
+      // "150" said at 14.73s
+      tl.fromTo(".s2-stat1", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.4)" }, 14.2);
+      // "15%" said at 18.41s
+      tl.fromTo(".s2-stat2", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.4)" }, 17.9);
+      // "lifted engagement by 5%" — "lifted" at 20.43, "5%" at 21.79
+      tl.fromTo(".s2-stat3", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.4)" }, 20.0);
+
+      tl.to("#scene-2", { opacity: 0, duration: 0.4 }, 22.8);
+
+      // ===== SCENE 3: JUSPAY (23.2 - 42.3s) =====
+      tl.set("#scene-3", { opacity: 1 }, 23.2);
+      tl.fromTo(".s3-period",  { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 23.3);
+      tl.fromTo(".s3-company", { y: 40,  opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 23.5);
+      tl.to(".s3-role", { opacity: 1, duration: 0.4 }, 24.0);
+
+      // "$3.4" said at 25.83s
+      tl.fromTo(".s3-stat1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 25.3);
+
+      // "UPI, cards, wallets, bank transfers" — "UPI" at 32.49s
+      tl.fromTo(".s3-methods-label", { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4 }, 31.7);
+      tl.to(".s3-method-chips", { opacity: 1, duration: 0.5 }, 32.0);
+
+      // "99.9%" said at 35.62s
+      tl.fromTo(".s3-stat2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 35.1);
+      // "20 plus" said at 38.01s
+      tl.fromTo(".s3-stat3", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 37.5);
+
+      tl.to("#scene-3", { opacity: 0, duration: 0.4 }, 41.9);
+
+      // ===== SCENE 4: PAYSECURE (42.3 - 70.8s) — 4 beats =====
+      tl.set("#scene-4", { opacity: 1 }, 42.3);
+      tl.fromTo(".s4-period",  { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 42.4);
+      tl.fromTo(".s4-company", { y: 40,  opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 42.6);
+      tl.to(".s4-role", { opacity: 1, duration: 0.4 }, 43.1);
+
+      // Beat 1: 300+ integrations — "300" said at 45.44s
+      tl.fromTo(".s4-beat1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 44.5);
+      tl.to(".s4-beat1", { opacity: 0, y: -20, duration: 0.4 }, 47.0);
+
+      // Beat 2: LLM automation — "I automated" said at 47.76s
+      tl.fromTo(".s4-beat2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 47.4);
+      tl.fromTo(".s4-beat2-chips", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 52.0);
+      tl.to(".s4-beat2", { opacity: 0, y: -20, duration: 0.4 }, 55.8);
+
+      // Beat 3: Tokenization — "Visa" said at 56.83s, "4.2" at 61.05, "31" at 64.60
+      tl.fromTo(".s4-beat3", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 56.4);
+      tl.to(".s4-beat3", { opacity: 0, y: -20, duration: 0.4 }, 65.7);
+
+      // Beat 4: PRDs — "And I own the PRDs" around 66-67s
+      tl.fromTo(".s4-beat4", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 66.0);
+      tl.fromTo(".s4-prd-chip", { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, stagger: 0.3, ease: "expo.out" }, 66.4);
+
+      tl.to("#scene-4", { opacity: 0, duration: 0.4 }, 70.4);
+
+      // ===== SCENE 5: AI BRIDGE (70.8 - 79.3s) =====
+      tl.set("#scene-5", { opacity: 1 }, 70.8);
+      // "Outside work, I build with AI" at 70.81 - ~72.5s
+      tl.fromTo(".s5-eyebrow",  { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 70.9);
+      tl.fromTo(".s5-headline", { y: 30,  opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 71.2);
+
+      // "calorie estimator" at 73.44s
+      tl.fromTo(".s5-item1", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 73.0);
+      // "video resume in code" at 75.27s
+      tl.fromTo(".s5-item2", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 74.9);
+      // "9-week AI portfolio" at 76.48s
+      tl.fromTo(".s5-item3", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 76.2);
+
+      tl.to("#scene-5", { opacity: 0, duration: 0.4 }, 78.9);
+
+      // ===== SCENE 6: CRED LINE (79.3 - 85.5s) =====
+      tl.set("#scene-6", { opacity: 1 }, 79.3);
+      // "IIT" at 79.25s
+      tl.fromTo(".s6-cred1", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 79.3);
+      // "IIM" at 81.37s
+      tl.fromTo(".s6-cred2", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 81.2);
+      // "7 years in fintech" at 82.95 - 83.61s
+      tl.fromTo(".s6-cred3", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 82.8);
+
+      tl.to("#scene-6", { opacity: 0, duration: 0.4 }, 85.1);
+
+      // ===== SCENE 7: CTA (85.5 - 94s) =====
+      tl.set("#scene-7", { opacity: 1 }, 85.5);
+      // "If you're hiring a PM..." 85.53s
+      tl.fromTo(".s7-question", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "expo.out" }, 85.6);
+      // "Portfolio link" at 90.37s
+      tl.fromTo(".s7-link1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 90.0);
+      // "LinkedIn" at 91.19s
+      tl.fromTo(".s7-link2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 90.8);
+      // "Thanks for watching" at 92.33s
+      tl.to(".s7-thanks", { opacity: 1, duration: 0.5 }, 91.9);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main-graphics"] = tl;
+    </script>
+  </div>
+</template>
